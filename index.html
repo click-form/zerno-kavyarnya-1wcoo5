@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кав'ярня «Зерно» у Калуші — Головна</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span data-i18n="logo_text">Кав'ярня «Зерно»</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню та послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 data-i18n="hero_title">Кав’ярня «Зерно» — місце, де починається ранок і народжуються ідеї</h1>
+                    <p data-i18n="hero_subtitle">Затишний простір у Калуші на вулиці Ринковій, 5. Ароматна кава, свіжі десерти та приємна атмосфера щодня.</p>
+                    <div class="hero-buttons">
+                        <a href="services.html" class="btn btn-primary" data-i18n="btn_menu">Переглянути меню</a>
+                        <a href="contacts.html" class="btn btn-outline" data-i18n="btn_contacts">Знайти нас</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="images/photo-07.jpg" alt="Капучино з лате-арт та десерт на столі" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <section class="features section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 data-i18n="features_heading">Чому обирають «Зерно»</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">☕</div>
+                        <h3 data-i18n="feat_1_title">Добірна кава</h3>
+                        <p data-i18n="feat_1_desc">Широкий асортимент класичних кавових напоїв та запашний чай для вашого гарного настрою.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🍰</div>
+                        <h3 data-i18n="feat_2_title">Свіжі десерти</h3>
+                        <p data-i18n="feat_2_desc">Щоденно свіжі кондитерські вироби, а також прийом замовлень на ексклюзивні торти й пряники.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📍</div>
+                        <h3 data-i18n="feat_3_title">Зручне розташування</h3>
+                        <p data-i18n="feat_3_desc">Заклад розташований біля автостанції на вулиці Ринковій, 5 — ідеально для зустрічей.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner section-padding">
+            <div class="container cta-container">
+                <h2 data-i18n="cta_title">Завітайте до нас на чашку ароматної кави</h2>
+                <p data-i18n="cta_desc">Пн-Сб: 07:30 – 19:00, Нд: 10:00 – 19:00 | вул. Ринкова, 5, Калуш</p>
+                <a href="contacts.html" class="btn btn-primary" data-i18n="cta_btn">Контакти та карта</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 data-i18n="footer_name">Кав'ярня «Зерно»</h3>
+                <p data-i18n="footer_addr">вулиця Ринкова, 5, Калуш, Івано-Франківська область, Україна, 77300</p>
+                <p>Тел: <a href="tel:+380666869104">+380 66 686 9104</a></p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p data-i18n="footer_hours">Пн-Сб: 07:30 – 19:00<br>Нд: 10:00 – 19:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_social_title">Соціальні мережі</h4>
+                <p><a href="https://www.instagram.com/zerno_kavyarnya__/" target="_blank" rel="noopener">Instagram</a></p>
+                <p><a href="https://www.google.com/maps/search/?api=1&query=Кав%27ярня+Зерно+Калуш+вулиця+Ринкова+5" target="_blank" rel="noopener" data-i18n="footer_map">Google Maps</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Кав'ярня «Зерно». <span data-i18n="rights">Усі права захищені.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
