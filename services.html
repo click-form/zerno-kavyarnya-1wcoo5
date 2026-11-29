@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню та послуги — Кав'ярня «Зерно»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span data-i18n="logo_text">Кав'ярня «Зерно»</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" class="active" data-i18n="nav_services">Меню та послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="services_page_title">Меню та асортимент</h1>
+                <p data-i18n="services_page_subtitle">Кава, чай, свіжі десерти та індивідуальні замовлення</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="offerings-grid">
+                    
+                    <div class="offering-card">
+                        <div class="offering-img">
+                            <img src="images/photo-01.jpg" alt="Апетитний чизкейт з кремом у кав'ярні Зерно" loading="lazy">
+                        </div>
+                        <div class="offering-content">
+                            <h3 data-i18n="off_1_title">Ніжні чизкейти та десерти</h3>
+                            <p data-i18n="off_1_desc">Нарізаний чизкейт з білим кремом та інші свіжі солодощі на щодень до улюбленої кави.</p>
+                        </div>
+                    </div>
+
+                    <div class="offering-card">
+                        <div class="offering-img">
+                            <img src="images/photo-02.jpg" alt="Святкові святкові десерти на дерев'яному столі" loading="lazy">
+                        </div>
+                        <div class="offering-content">
+                            <h3 data-i18n="off_2_title">Святкова випічка та тістечка</h3>
+                            <p data-i18n="off_2_desc">Святкові тістечка з білим кремом та червоним декором, створені з особливою турботою.</p>
+                        </div>
+                    </div>
+
+                    <div class="offering-card">
+                        <div class="offering-img">
+                            <img src="images/photo-04.jpg" alt="Ніжні десерти в кокосовій стружці з мигдалем" loading="lazy">
+                        </div>
+                        <div class="offering-content">
+                            <h3 data-i18n="off_3_title">Фірмові солодощі</h3>
+                            <p data-i18n="off_3_desc">Тістечка в кокосовій стружці з горішком та вишуканим золотим декором.</p>
+                        </div>
+                    </div>
+
+                    <div class="offering-card">
+                        <div class="offering-img">
+                            <img src="images/photo-05.jpg" alt="Святковий солодкий рулет з ягодами" loading="lazy">
+                        </div>
+                        <div class="offering-content">
+                            <h3 data-i18n="off_4_title">Ексклюзивні торти та рулети</h3>
+                            <p data-i18n="off_4_desc">Білий рулет з кремом та ягодами. Також приймаємо замовлення на святкові торти та пряники до вашої події.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 data-i18n="footer_name">Кав'ярня «Зерно»</h3>
+                <p data-i18n="footer_addr">вулиця Ринкова, 5, Калуш, Івано-Франківська область, Україна, 77300</p>
+                <p>Тел: <a href="tel:+380666869104">+380 66 686 9104</a></p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p data-i18n="footer_hours">Пн-Сб: 07:30 – 19:00<br>Нд: 10:00 – 19:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_social_title">Соціальні мережі</h4>
+                <p><a href="https://www.instagram.com/zerno_kavyarnya__/" target="_blank" rel="noopener">Instagram</a></p>
+                <p><a href="https://www.google.com/maps/search/?api=1&query=Кав%27ярня+Зерно+Калуш+вулиця+Ринкова+5" target="_blank" rel="noopener" data-i18n="footer_map">Google Maps</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Кав'ярня «Зерно». <span data-i18n="rights">Усі права захищені.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
