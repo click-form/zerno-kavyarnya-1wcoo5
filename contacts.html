@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Кав'ярня «Зерно»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span data-i18n="logo_text">Кав'ярня «Зерно»</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню та послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="contacts_page_title">Контакти</h1>
+                <p data-i18n="contacts_page_subtitle">Завітайте до нас або зв'яжіться зручним способом</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container contacts-grid">
+                <div class="contacts-info">
+                    <div class="contact-item">
+                        <h3 data-i18n="c_address_title">Адреса</h3>
+                        <p data-i18n="footer_addr">вулиця Ринкова, 5, Калуш, Івано-Франківська область, Україна, 77300</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="c_phone_title">Телефон</h3>
+                        <p><a href="tel:+380666869104">+380 66 686 9104</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="c_hours_title">Графік роботи</h3>
+                        <p data-i18n="footer_hours">Пн-Сб: 07:30 – 19:00<br>Нд: 10:00 – 19:00</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-i18n="c_social_title">Соцмережі та карти</h3>
+                        <p><a href="https://www.instagram.com/zerno_kavyarnya__/" target="_blank" rel="noopener">Instagram</a></p>
+                        <p><a href="https://www.google.com/maps/search/?api=1&query=Кав%27ярня+Зерно+Калуш+вулиця+Ринкова+5" target="_blank" rel="noopener" data-i18n="footer_map">Google Maps</a></p>
+                    </div>
+                </div>
+                <div class="contacts-map">
+                    <div class="map-card">
+                        <h3 data-i18n="map_heading">Ми на карті</h3>
+                        <p data-i18n="map_desc">Кав'ярня розташована неподалік від автостанції у місті Калуш.</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Кав%27ярня+Зерно+Калуш+вулиця+Ринкова+5" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="map_btn">Відкрити в Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 data-i18n="footer_name">Кав'ярня «Зерно»</h3>
+                <p data-i18n="footer_addr">вулиця Ринкова, 5, Калуш, Івано-Франківська область, Україна, 77300</p>
+                <p>Тел: <a href="tel:+380666869104">+380 66 686 9104</a></p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p data-i18n="footer_hours">Пн-Сб: 07:30 – 19:00<br>Нд: 10:00 – 19:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_social_title">Соціальні мережі</h4>
+                <p><a href="https://www.instagram.com/zerno_kavyarnya__/" target="_blank" rel="noopener">Instagram</a></p>
+                <p><a href="https://www.google.com/maps/search/?api=1&query=Кав%27ярня+Зерно+Калуш+вулиця+Ринкова+5" target="_blank" rel="noopener" data-i18n="footer_map">Google Maps</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Кав'ярня «Зерно». <span data-i18n="rights">Усі права захищені.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
